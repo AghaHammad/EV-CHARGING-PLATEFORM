@@ -70,7 +70,6 @@ const Login = () => {
 
   return (
     <div className="min-h-screen bg-gray-100 flex flex-col">
-      {/* Header */}
       <div className="flex justify-between items-center px-8 py-4 bg-white shadow-sm">
         <div className="flex items-center gap-2">
           <div className="bg-blue-600 text-white p-2 rounded-lg">⚡</div>
@@ -84,7 +83,6 @@ const Login = () => {
         </div>
       </div>
 
-      {/* Card */}
       <div className="flex flex-1 items-center justify-center p-6">
         <div className="bg-white w-full max-w-md rounded-2xl shadow-xl p-8">
           <div className="flex justify-center mb-6">
@@ -98,7 +96,6 @@ const Login = () => {
           </p>
 
           <form onSubmit={handleSubmit} noValidate>
-            {/* Email */}
             <div className="mb-4">
               <label className="text-sm text-gray-600 mb-1 block">
                 Email Address
@@ -122,7 +119,6 @@ const Login = () => {
               )}
             </div>
 
-            {/* Password */}
             <div className="mb-4">
               <div className="flex justify-between text-sm mb-1">
                 <label className="text-gray-600">Password</label>
@@ -168,7 +164,6 @@ const Login = () => {
               <span>Remember me for 30 days</span>
             </div>
 
-            {/* Button */}
             <button
               type="submit"
               disabled={!isFormValid}
@@ -193,7 +188,6 @@ const Login = () => {
         </div>
       </div>
 
-      {/* Footer */}
       <div className="text-center text-xs text-gray-500 py-6">
         © 2026 EcoCharge & Service. All rights reserved.
         <div className="mt-2 space-x-4">

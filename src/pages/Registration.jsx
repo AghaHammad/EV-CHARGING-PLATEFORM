@@ -14,7 +14,6 @@ const Register = () => {
 
   const [errors, setErrors] = useState({});
 
-  // Validation Function
   const validateField = (name, value) => {
     let error = "";
 
@@ -103,10 +102,8 @@ const Register = () => {
         </div>
       </div>
 
-      {/* Card */}
       <div className="flex flex-1 items-center justify-center p-6">
         <div className="bg-white w-full max-w-md rounded-2xl shadow-xl overflow-hidden">
-          {/* Image */}
           <div
             className="h-48 bg-cover bg-center"
             style={{
@@ -122,7 +119,6 @@ const Register = () => {
             </p>
 
             <form onSubmit={handleSubmit} noValidate>
-              {/* Full Name */}
               <div className="mb-4">
                 <label className="text-sm text-gray-600 mb-1 flex items-center gap-2">
                   <User size={16} /> Full Name
@@ -140,7 +136,6 @@ const Register = () => {
                 )}
               </div>
 
-              {/* Email + Phone */}
               <div className="grid grid-cols-2 gap-4 mb-4">
                 <div>
                   <label className="text-sm text-gray-600 mb-1 flex items-center gap-2">
@@ -177,7 +172,6 @@ const Register = () => {
                 </div>
               </div>
 
-              {/* Password */}
               <div className="mb-4">
                 <label className="text-sm text-gray-600 mb-1 flex items-center gap-2">
                   <Lock size={16} /> Password
@@ -215,7 +209,6 @@ const Register = () => {
                 )}
               </div>
 
-              {/* Checkbox */}
               <div className="flex items-center gap-2 text-sm text-gray-600 mb-4">
                 <input
                   type="checkbox"
@@ -238,7 +231,6 @@ const Register = () => {
                 <p className="text-red-500 text-xs mb-4">{errors.agree}</p>
               )}
 
-              {/* Button */}
               <button
                 type="submit"
                 disabled={!isFormValid}
@@ -262,7 +254,6 @@ const Register = () => {
         </div>
       </div>
 
-      {/* Footer */}
       <div className="text-center text-xs text-gray-500 py-6">
         © 2026 EcoCharge & Service. All rights reserved.
         <div className="mt-2 space-x-4">
