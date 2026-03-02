@@ -11,6 +11,7 @@ const AppRoutes = () =>{
             <Route path="/Registration" element={<Registration />} />
             <Route path="/login" element={<Login />} />
             <Route path="/clientDashboard" element={<ClientDashboard/>}/>
+             
         </Routes>
     )
 }
